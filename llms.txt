@@ -1,0 +1,17 @@
+# Homeberry
+
+> Kept with Jobin's portfolio. byhomeberry.com is the site of Homeberry AI Solutions Ltd (registered in England and Wales, company number 16797161) and of its founder, Jobin Benny, who builds and runs systems, bots and films for businesses.
+
+## Jobin Benny
+
+- [Portfolio](https://byhomeberry.com/jobin/): what he has built, with figures, and how to hire him.
+- [Portfolio as plain text](https://byhomeberry.com/jobin/llms.txt): the same, written for AI tools, with a section for AI agents acting for a buyer.
+
+## Services on this site
+
+- [Home page](https://byhomeberry.com/): Homeberry's current services.
+- [Homeberry Bid Desk](https://byhomeberry.com/bid-desk/): tender answers for UK home-care providers, repaired or written.
+
+## Contact
+
+- jobin@byhomeberry.com
