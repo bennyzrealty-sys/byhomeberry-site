@@ -1,0 +1,54 @@
+# Jobin Benny
+
+> Jobin Benny builds and runs systems for small businesses: a desk that answers every customer message, a website that keeps itself current, and content that goes out on schedule. He is based in Sheffield, UK, works in English and Malayalam, and is available for projects. Contact: jobin@byhomeberry.com
+
+The figures below come from each business's own records.
+
+## Businesses that run on his systems
+
+- [Bennyz Realty](https://bennyzrealty.com/): a property business in Kottayam district, Kerala, trading since 1999. He built its digital side from 2025: a customer desk on WhatsApp, Instagram and Facebook in Malayalam and English (a first reply in a median of 100 seconds, day or night, across 1,834 replies in a month); a website that rebuilds itself from the listings database every 12 hours; a land value finder with 470,288 government minimum values across 95 villages; posters, reels and films approved by staff before posting.
+- [Sorted](https://homeberry.ai/): the trading name of Homeberry AI Solutions Ltd, which he founded in Sheffield in October 2025. It prepares Indian consular paperwork for families in the UK (12 services, fixed fees, card payment). He built its site and checkout, a free Life in the UK study app with 900+ practice questions that works offline, and a marketing system that makes, checks and books posts on Facebook, Instagram and YouTube (108 posts made and booked by the end of December 2026).
+- [Life in the UK Test 2027: the whole story in one animated film](https://youtu.be/VD8LXiHILzg): a 68-minute animated film in 45 chapters, public since 26 December 2026.
+
+## Films, 3D and animation
+
+- House tours that cut themselves: from phone clips filmed by staff come three finished videos per house (a 12-second trailer and two full tours, cut to the beat, with cover and caption) in about half an hour, posted once staff approve.
+- 3D sequences: in one 88-second tour a villa still under construction builds itself in 3D for 14 seconds.
+- Animated explainers, story films and quiz films in Malayalam, more than 80 films and tests in five weeks. Cartoon characters are in progress.
+- For Sorted: a 68-minute animated film and more than 30 short study and quiz films.
+
+## Bots and scheduled jobs
+
+- More than fifty bots and scheduled jobs across the two businesses.
+- Bots that talk to customers on WhatsApp, Instagram and Facebook, reply to comments under posts, clear spam and pass on staff instructions.
+- A listings-desk bot: every hour it turns staff posts in a group chat into live listings and sold records, asks staff when something is unclear and reminds them.
+- Poster and reel bots: two poster designs and a trailer reel for each new listing, posted only after staff approve and checked afterwards.
+- Watchers, reports and self-repair: nightly staff-task checks, daily requests to Google, watches on official fees, an exam syllabus and government land rates, health checks that restart what stops, daily and weekly reports, and one private screen that shows it all.
+
+## Found in search, by AI assistants and on social (Bennyz Realty)
+
+- Asked 12 questions a property buyer would ask, signed out, ChatGPT named the business in 9 to 11 of them on each of four checks in December 2026. Google's AI answers named it in 9 to 11 on each of three checks.
+- Google search: 249 clicks in the 28 days to 28 December 2026, against 161 in the 28 days before, from 8,130 appearances at an average position of 7.9.
+- Pages in Google's index: 36 of 246 on 28 November 2026; 299 of 370 on 28 December 2026.
+- One Instagram reel (June 2026): 931,520 views, 14,304 shares, 7,433 saves. The page has 31,381 followers and 9.8 million reel plays in 18 months (at 30 November 2026).
+- Google's phone speed test: home page 99, sold-prices page 100 (December 2026). A daily check read 372 pages on 30 December 2026 and found 1,571 valid structured-data items and no errors.
+
+## Built on his own time
+
+- [Ezhuthu](https://ezhuthu-omega.vercel.app/): an offline editor for very long Malayalam and English documents. An 80,022-word document opens in under 0.2 seconds in its own tests.
+- [Text Extractor](https://bennyzrealty-sys.github.io/Text-Extractot/): turns screenshots into text on the device itself.
+- A Malayalam voice of his own (in progress): a voice that runs on the business's own computer instead of a pay-per-use service, trained on 87 minutes of a colleague's recordings with his consent. Turning a customer's voice note into text already works, in about four seconds.
+
+## What he can build for a business
+
+- A customer desk that answers on WhatsApp, Instagram or a website from the business's own price list and rules, and hands over to a person when unsure.
+- A website that updates itself from the spreadsheet or database the business already keeps.
+- Films and animation: house and product tours cut from phone clips, animated explainers, 3D sequences and story films, in English or Malayalam.
+- A content line: posters, films and posts made, checked and booked on a schedule, with approval before anything goes out.
+- Bots and scheduled jobs: bots that answer, publish, remind and report, and routine jobs done on a clock.
+- Small tools: study apps, look-ups, calculators, and alerts that watch something and report when it changes.
+
+## Contact
+
+- Email: jobin@byhomeberry.com
+- Company: Homeberry AI Solutions Ltd, registered in England and Wales, company number 16797161
