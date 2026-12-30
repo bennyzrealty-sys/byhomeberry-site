@@ -9,6 +9,7 @@
 
 ## Services on this site
 
+- [For estate agencies](https://byhomeberry.com/agencies/): getting an agency named by ChatGPT and found on Google, one agency per town, paid only if the agreed target is met.
 - [Home page](https://byhomeberry.com/): Homeberry's current services.
 - [Homeberry Bid Desk](https://byhomeberry.com/bid-desk/): tender answers for UK home-care providers, repaired or written.
 

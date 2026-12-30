@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Does ChatGPT say your name? For estate agencies</title>
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://byhomeberry.com/agencies/">
+<meta name="description" content="For estate agencies: get named by ChatGPT and found on Google. One agency per town, and you pay only if the agreed target is met.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anek+Latin:wdth,wght@75..125,100..800&amp;family=Anek+Malayalam:wght@500;700&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&amp;display=swap" rel="stylesheet">
+<style>
+  :root {
+    /* Layout: a run sheet. A left rail carries places, dates and counts in mono; the right column carries the work.
+       One loud thing only: the name and the highlighted sentence under it. Everything else is ruled and quiet. */
+    --paper: #eef1f5;
+    --wash: #e1e6ee;
+    --ink: #141a2e;
+    --soft: #4b556b;
+    --rule: #c4ccd9;
+    --accent: #e9a800;
+    --accent-ink: #141a2e;
+    --live: #17735a;
+    --display: "Anek Latin", "Arial Narrow", system-ui, sans-serif;
+    --body: "Source Serif 4", Georgia, "Times New Roman", serif;
+    --mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+    --ml: "Anek Malayalam", "Anek Latin", sans-serif;
+    color-scheme: light;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --paper: #0f1320;
+      --wash: #181e30;
+      --ink: #e9edf5;
+      --soft: #a0abc0;
+      --rule: #2c3449;
+      --accent: #f2b530;
+      --accent-ink: #141a2e;
+      --live: #56cfa9;
+      color-scheme: dark;
+    }
+  }
+  :root[data-theme="dark"] {
+    --paper: #0f1320;
+    --wash: #181e30;
+    --ink: #e9edf5;
+    --soft: #a0abc0;
+    --rule: #2c3449;
+    --accent: #f2b530;
+    --accent-ink: #141a2e;
+    --live: #56cfa9;
+    color-scheme: dark;
+  }
+
+  * { box-sizing: border-box; }
+  html { font-size: 17px; -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: var(--body);
+    line-height: 1.6;
+    overflow-wrap: break-word;
+  }
+  .wrap { max-width: 74rem; margin: 0 auto; padding: 0 clamp(1rem, 4vw, 3rem); }
+  a { color: inherit; text-decoration: underline; text-decoration-color: var(--accent); text-decoration-thickness: 2px; text-underline-offset: 3px; }
+  a:hover { background: var(--accent); color: var(--accent-ink); text-decoration-color: transparent; }
+  a:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+  p { margin: 0; }
+
+  .mono { font-family: var(--mono); font-size: 0.76rem; letter-spacing: 0.02em; color: var(--soft); }
+
+  /* draft strip */
+  .draft { background: var(--wash); border-bottom: 1px solid var(--rule); }
+  .draft p { font-family: var(--mono); font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; padding: 0.55rem 0; color: var(--soft); }
+
+  /* hero */
+  .hero { padding-top: clamp(2.2rem, 6vw, 5rem); padding-bottom: clamp(2rem, 5vw, 3.5rem); }
+  .kicker { display: flex; flex-wrap: wrap; gap: 0.35rem 1.4rem; }
+  .kicker .ml { font-family: var(--ml); font-size: 0.86rem; letter-spacing: 0; }
+  h1 {
+    font-family: var(--display);
+    font-stretch: 125%;
+    font-variation-settings: "wdth" 125;
+    font-weight: 800;
+    font-size: clamp(3.4rem, 15.5vw, 12.5rem);
+    line-height: 0.84;
+    letter-spacing: -0.02em;
+    text-transform: uppercase;
+    margin: 0.28em 0 0.32em;
+  }
+  h1 span { display: block; }
+  .thesis-line { max-width: 44rem; }
+  .thesis {
+    font-family: var(--display);
+    font-stretch: 100%;
+    font-variation-settings: "wdth" 100;
+    font-weight: 600;
+    font-size: clamp(1.3rem, 2.7vw, 2.05rem);
+    line-height: 1.5;
+    background: var(--accent);
+    color: var(--accent-ink);
+    padding: 0.1em 0.34em;
+    -webkit-box-decoration-break: clone;
+    box-decoration-break: clone;
+  }
+  .lede { max-width: 56ch; margin-top: 1.5rem; font-size: 1.14rem; }
+
+  /* ledger */
+  .ledger { display: grid; grid-template-columns: repeat(auto-fit, minmax(13.5rem, 1fr)); border-top: 3px solid var(--ink); border-bottom: 1px solid var(--rule); }
+  .ledger div { padding: 1.1rem 1.2rem 1.25rem 0; border-right: 1px solid var(--rule); margin-right: 1.2rem; }
+  .ledger div:last-child { border-right: 0; margin-right: 0; }
+  .fig {
+    font-family: var(--display);
+    font-stretch: 80%;
+    font-variation-settings: "wdth" 80;
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+    font-size: clamp(2.5rem, 5vw, 3.7rem);
+    line-height: 1;
+    display: block;
+  }
+  .fig small { font-size: 0.45em; font-weight: 600; letter-spacing: 0.01em; }
+  .ledger p { margin-top: 0.5rem; font-size: 0.98rem; line-height: 1.4; }
+  .ledger .mono { display: block; margin-top: 0.35rem; }
+
+  /* sheets */
+  .sheet { display: grid; grid-template-columns: 13rem minmax(0, 1fr); gap: 0 2.4rem; border-top: 3px solid var(--ink); padding: 1.6rem 0 3.2rem; margin-top: 3.2rem; }
+  .rail { font-family: var(--mono); font-size: 0.76rem; line-height: 1.75; color: var(--soft); }
+  .rail .idx { font-family: var(--display); font-stretch: 80%; font-variation-settings: "wdth" 80; font-weight: 700; font-size: 3.1rem; line-height: 1; color: var(--ink); display: block; margin-bottom: 0.6rem; }
+  .rail span { display: block; }
+  h2 {
+    font-family: var(--display);
+    font-stretch: 112%;
+    font-variation-settings: "wdth" 112;
+    font-weight: 750;
+    font-size: clamp(1.9rem, 3.8vw, 3.1rem);
+    line-height: 1.02;
+    letter-spacing: -0.01em;
+    margin: 0;
+    text-wrap: balance;
+  }
+  .what { margin-top: 0.7rem; max-width: 58ch; font-size: 1.14rem; color: var(--soft); font-style: italic; }
+  .rows { list-style: none; margin: 1.6rem 0 0; padding: 0; }
+  .rows li { display: grid; grid-template-columns: minmax(0, 1fr) 11.5rem; gap: 0.3rem 2rem; align-items: start; border-top: 1px solid var(--rule); padding: 1.05rem 0 1.15rem; }
+  h3 { font-family: var(--display); font-weight: 650; font-size: 1.16rem; line-height: 1.25; margin: 0 0 0.25rem; }
+  .rows p { max-width: 60ch; }
+  .side { text-align: right; }
+  .side .fig { font-size: 2.05rem; }
+  .side .mono { display: block; margin-top: 0.3rem; line-height: 1.45; }
+  .live { font-family: var(--mono); font-size: 0.7rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--live); white-space: nowrap; }
+  .live::before { content: ""; display: inline-block; width: 0.5em; height: 0.5em; border-radius: 50%; background: currentColor; margin-right: 0.45em; vertical-align: 0.08em; }
+  .where { font-family: var(--mono); font-size: 0.78rem; margin-top: 0.45rem; }
+
+  /* small builds */
+  .builds { display: grid; grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr)); gap: 0 2rem; margin-top: 1.6rem; }
+  .builds article { border-top: 1px solid var(--rule); padding: 1.05rem 0 1.3rem; min-width: 0; }
+
+  /* offers */
+  .offers { list-style: none; margin: 1.6rem 0 0; padding: 0; counter-reset: offer; }
+  .offers li { counter-increment: offer; display: grid; grid-template-columns: 2.6rem minmax(0, 1fr); border-top: 1px solid var(--rule); padding: 0.95rem 0 1.05rem; }
+  .offers li::before { content: counter(offer, decimal-leading-zero); font-family: var(--mono); font-size: 0.76rem; color: var(--soft); padding-top: 0.3rem; }
+  .offers p { max-width: 60ch; }
+
+  .method { margin-top: 1.4rem; max-width: 34ch; font-size: clamp(1.25rem, 2.2vw, 1.6rem); line-height: 1.42; }
+  .method + .method { margin-top: 1rem; }
+
+  .contact { border-top: 3px solid var(--ink); margin-top: 3.2rem; padding: 2rem 0 1rem; }
+  .contact h2 { max-width: 16ch; }
+  .contact .addr { font-family: var(--mono); font-size: clamp(1rem, 2.4vw, 1.35rem); margin-top: 1.1rem; }
+  footer { padding: 2.2rem 0 3rem; }
+  footer p { max-width: 70ch; }
+
+  @media (max-width: 760px) {
+    .sheet { grid-template-columns: minmax(0, 1fr); padding-top: 1.2rem; margin-top: 2.4rem; }
+    .rail { display: flex; flex-wrap: wrap; gap: 0 1.1rem; align-items: baseline; margin-bottom: 1rem; }
+    .rail .idx { font-size: 2.2rem; margin: 0 0.4rem 0 0; }
+    .rows li { grid-template-columns: minmax(0, 1fr); }
+    .side { text-align: left; display: flex; flex-wrap: wrap; gap: 0.2rem 0.9rem; align-items: baseline; }
+    .side .mono { margin-top: 0; }
+    .ledger div { border-right: 0; margin-right: 0; border-top: 1px solid var(--rule); }
+    .ledger div:first-child { border-top: 0; }
+  }
+</style>
+</head>
+<body>
+
+
+<header class="hero wrap">
+  <p class="kicker mono"><span>For estate agencies</span><span>One agency per town</span><span>Pay only on results</span></p>
+  <h1 style="font-size:clamp(2.6rem,9.5vw,7.4rem);line-height:0.9"><span>Does ChatGPT</span><span>say your name?</span></h1>
+  <p class="thesis-line"><span class="thesis">Buyers now ask an AI assistant which estate agent to call. For one agency it answers with their name. I built that, and I will build it for you.</span></p>
+  <p class="lede">You pay nothing unless it works. We agree the target in writing before I start, and if I miss it you owe nothing and keep everything I built.</p>
+</header>
+
+<section class="wrap" aria-label="Results">
+  <div class="ledger">
+    <div>
+      <span class="fig">9<small> to </small>11</span>
+      <p>of 12 buyer questions that ChatGPT now answers with the agency's name.</p>
+      <span class="mono">four checks · December 2026</span>
+    </div>
+    <div>
+      <span class="fig">+55<small>%</small></span>
+      <p>more clicks from Google in a single month.</p>
+      <span class="mono">161 to 249</span>
+    </div>
+    <div>
+      <span class="fig">100<small> sec</small></span>
+      <p>to a typical first reply, day or night.</p>
+      <span class="mono">across 1,834 replies in a month</span>
+    </div>
+    <div>
+      <span class="fig">931,520</span>
+      <p>views of a single reel about the area it sells in.</p>
+      <span class="mono">shared 14,304 times</span>
+    </div>
+  </div>
+</section>
+
+<main class="wrap">
+
+  <section class="sheet">
+    <div class="rail">
+      <span class="idx">01</span>
+      <span>The proof</span>
+      <span>Bennyz Realty</span>
+      <span>Kottayam, Kerala</span>
+    </div>
+    <div>
+      <h2>One agency, eighteen months</h2>
+      <p class="what">Bennyz Realty has sold property since 1999 and had no website until May 2025. This is what its digital side does now.</p>
+      <ul class="rows">
+        <li>
+          <div>
+            <h3>AI assistants name it</h3>
+            <p>Ask ChatGPT the questions a buyer in the district would ask, and it names the agency in 9 to 11 of 12, as its first pick for three of them. Google's AI answers do the same.</p>
+          </div>
+          <div class="side"><span class="live">Checked weekly</span></div>
+        </li>
+        <li>
+          <div>
+            <h3>Google sends it buyers</h3>
+            <p>The site sits on the first page on average, and Google now lists 299 of its pages, up from 36 a month earlier. Its phone speed score is 99 out of 100.</p>
+            <p class="where"><a href="https://bennyzrealty.com/">bennyzrealty.com</a></p>
+          </div>
+          <div class="side"><span class="live">Live</span></div>
+        </li>
+        <li>
+          <div>
+            <h3>No enquiry waits</h3>
+            <p>A message on WhatsApp, Instagram or Facebook typically gets its first answer in about a minute and a half, at any hour, and the serious buyers are handed to staff with a summary.</p>
+          </div>
+          <div class="side"><span class="live">Day and night</span></div>
+        </li>
+        <li>
+          <div>
+            <h3>The listings look after themselves</h3>
+            <p>Staff post a new property in their group chat. Within the hour it is on the site with a write-up, and a poster and a short video are ready for them to approve. When it sells, it comes down.</p>
+          </div>
+          <div class="side"><span class="live">Every listing</span></div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="sheet">
+    <div class="rail">
+      <span class="idx">02</span>
+      <span>The deal</span>
+      <span>60 days</span>
+      <span>Nothing up front</span>
+    </div>
+    <div>
+      <h2>How it works</h2>
+      <ol class="offers">
+        <li><div><h3>We agree the target, in writing</h3><p>You and I choose ten questions your buyers and sellers really ask, and I record what ChatGPT and Google answer today. The target is a number we both sign: for example, your agency named in six of the ten.</p></div></li>
+        <li><div><h3>I do the work, at no charge</h3><p>Sixty days. Your site made fast and readable by the assistants, the pages buyers search for, and your listings kept current. You give me access and about half an hour.</p></div></li>
+        <li><div><h3>We run the same check again</h3><p>Same questions, same method, and you watch. If the target is met you pay the fee we fixed at the start. If it is not, you owe nothing and keep everything I built.</p></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="sheet">
+    <div class="rail">
+      <span class="idx">03</span>
+      <span>Straight answers</span>
+    </div>
+    <div>
+      <h2>What you should know first</h2>
+      <ul class="rows">
+        <li><div><h3>Is the result guaranteed?</h3><p>No. Nobody controls what an AI assistant says. That is exactly why you pay only if it happens.</p></div><div class="side"></div></li>
+        <li><div><h3>Why one agency per town?</h3><p>Because I cannot honestly promise two competitors the same top answer. The first agency in a town to say yes is the only one I work for there.</p></div><div class="side"></div></li>
+        <li><div><h3>What happens after the 60 days?</h3><p>You can keep it running yourself, or I look after it for a monthly fee. There is no contract that ties you in.</p></div><div class="side"></div></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="contact">
+    <h2>Want to see what ChatGPT says about you today?</h2>
+    <p class="addr"><a href="mailto:jobin@byhomeberry.com">jobin@byhomeberry.com</a></p>
+    <p class="lede">Send me your agency's name and town. I will ask the questions and send you the answers, free, whether or not we work together.</p>
+  </section>
+
+</main>
+
+<footer class="wrap">
+  <p class="mono">Jobin Benny · <a href="https://byhomeberry.com/jobin/">more of my work</a> · Figures are from Bennyz Realty's own records. Homeberry AI Solutions Ltd is registered in England and Wales, company number 16797161.</p>
+</footer>
+
+</body>
+</html>
