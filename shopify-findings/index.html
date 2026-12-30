@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What we found in 913 Shopify catalogues | by Homeberry</title>
+<meta name="description" content="We read the public product feeds of 913 Shopify shops. About three in four had at least one of six common gaps. The figures, how to fix each one, and a free check of your own shop.">
+<link rel="canonical" href="https://byhomeberry.com/shopify-findings/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="What we found in 913 Shopify catalogues">
+<meta property="og:description" content="We read the public product feeds of 913 Shopify shops. About three in four had at least one of six common gaps. The figures, how to fix each one, and a free check of your own shop.">
+<meta property="og:url" content="https://byhomeberry.com/shopify-findings/">
+<meta property="og:image" content="https://byhomeberry.com/shopify-findings/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="627">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%237a2e4d'/%3E%3C/svg%3E">
+<style>
+  :root { --ink:#1d1a1f; --soft:#5d5660; --line:#e6e0e4; --berry:#7a2e4d; --tint:#eee3e8; --paper:#fbf9f7; --card:#ffffff; }
+  * { box-sizing:border-box; }
+  html { scroll-behavior:smooth; }
+  body { margin:0; font:17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; color:var(--ink); background:var(--paper); }
+  .wrap { max-width:880px; margin:0 auto; padding:0 22px; }
+  header { padding:28px 0 0; }
+  .brand { font-weight:700; letter-spacing:.2px; }
+  .brand a { color:var(--berry); text-decoration:none; }
+  .brand a:hover { text-decoration:underline; }
+  .brand span { color:var(--soft); font-weight:500; }
+  h1 { font-size:clamp(30px,5vw,44px); line-height:1.15; margin:44px 0 14px; letter-spacing:-.5px; }
+  .lede { font-size:19px; color:var(--soft); max-width:660px; margin:0 0 34px; }
+  h2 { font-size:26px; margin:60px 0 8px; letter-spacing:-.3px; line-height:1.25; }
+  h3 { font-size:19px; margin:0 0 4px; line-height:1.35; }
+  p { margin:0 0 12px; }
+  .narrow { max-width:680px; }
+  a { color:var(--berry); }
+  a:focus-visible, summary:focus-visible { outline:3px solid #c98aa5; outline-offset:3px; border-radius:4px; }
+  .chart, .ask { background:var(--card); border:1px solid var(--line); border-radius:14px; }
+  .chart { padding:24px 24px 18px; }
+  .chart .t { font-weight:650; margin:0; }
+  .chart .s { color:var(--soft); font-size:15px; margin:0 0 14px; }
+  .row { position:relative; display:grid; grid-template-columns:minmax(0,300px) 1fr 52px; gap:16px; align-items:center; padding:9px 0; color:var(--ink); text-decoration:none; }
+  h1 span { display:block; }
+  .row .n { text-decoration:underline; text-decoration-color:var(--line); text-underline-offset:4px; }
+  .row:hover .n { text-decoration-color:var(--berry); }
+  .track { height:16px; background:var(--tint); border-radius:0 4px 4px 0; }
+  .fill { display:block; height:16px; background:var(--berry); border-radius:0 4px 4px 0; }
+  .v { font-weight:650; text-align:right; font-variant-numeric:tabular-nums; }
+  .tip { position:absolute; right:52px; bottom:calc(100% - 6px); background:var(--ink); color:#fff; font-size:14px; line-height:1.4; padding:7px 11px; border-radius:8px; opacity:0; pointer-events:none; transition:opacity .12s; z-index:2; max-width:320px; }
+  .row:hover .tip, .row:focus-visible .tip { opacity:1; }
+  details { margin-top:12px; border-top:1px solid var(--line); padding-top:12px; font-size:15.5px; }
+  summary { cursor:pointer; color:var(--berry); }
+  .scroll { overflow-x:auto; }
+  table { border-collapse:collapse; width:100%; margin-top:10px; min-width:500px; }
+  th, td { text-align:left; padding:8px 12px 8px 0; border-bottom:1px solid var(--line); vertical-align:top; }
+  th { color:var(--soft); font-weight:600; }
+  .r { text-align:right; font-variant-numeric:tabular-nums; }
+  .item { display:grid; grid-template-columns:104px 1fr; gap:22px; padding:26px 0; border-top:1px solid var(--line); scroll-margin-top:16px; }
+  .big { font-size:34px; font-weight:700; letter-spacing:-.8px; line-height:1.1; }
+  .big small { display:block; font-size:13.5px; font-weight:500; letter-spacing:0; color:var(--soft); line-height:1.35; margin-top:6px; }
+  .item p { max-width:640px; }
+  .fix { margin:0; }
+  .ask { padding:28px; margin-top:40px; }
+  .ask h2 { margin-top:0; }
+  .cta { display:inline-block; background:var(--berry); color:#fff; text-decoration:none; padding:13px 22px; border-radius:10px; font-weight:600; margin:6px 0 12px; }
+  .cta:hover { background:#64243e; }
+  .fine { color:var(--soft); font-size:15px; margin:0; max-width:680px; }
+  ul { padding-left:20px; margin:12px 0; }
+  li { margin:8px 0; max-width:680px; }
+  footer { margin-top:64px; border-top:1px solid var(--line); padding:26px 0 48px; font-size:14.5px; color:var(--soft); }
+  @media (max-width:640px) {
+    h1 { margin-top:30px; }
+    .chart { padding:20px 18px 16px; }
+    .row { grid-template-columns:1fr 48px; gap:4px 12px; }
+    .row .n { grid-column:1 / -1; }
+    .tip { display:none; }
+    .item { grid-template-columns:1fr; gap:10px; }
+    .big small { display:inline; margin-left:10px; }
+    .ask { padding:22px 18px; }
+  }
+  @media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } .tip { transition:none; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header><div class="brand"><a href="/">by Homeberry</a> <span>· Homeberry AI Solutions Ltd</span></div></header>
+
+  <h1><span>We read 913 Shopify catalogues.</span> <span>About three in four had at least one of these six gaps.</span></h1>
+  <p class="lede">On 29 December 2026 we read the product feed these shops publish: 281,227 products in all. Here is what kept coming up, and how to fix each one yourself. No shop is named.</p>
+
+  <div class="chart">
+    <p class="t">Share of shops with each gap</p>
+    <p class="s">Out of 913 shops. A shop can appear in more than one row.</p>
+      <a class="row" href="#nodesc"><span class="n">Products with no description</span><span class="track"><span class="fill" style="width:35%"></span></span><span class="v">35%</span><span class="tip">319 of 913 shops. Typical affected shop: 4 products.</span></a>
+      <a class="row" href="#sku"><span class="n">One SKU on two different products</span><span class="track"><span class="fill" style="width:27%"></span></span><span class="v">27%</span><span class="tip">249 of 913 shops. Typical affected shop: 8 products.</span></a>
+      <a class="row" href="#noimg"><span class="n">Products with no image</span><span class="track"><span class="fill" style="width:25%"></span></span><span class="v">25%</span><span class="tip">232 of 913 shops. Typical affected shop: 2 products.</span></a>
+      <a class="row" href="#opt"><span class="n">One option, spelled two ways</span><span class="track"><span class="fill" style="width:25%"></span></span><span class="v">25%</span><span class="tip">231 of 913 shops. Typical affected shop: 1 option name.</span></a>
+      <a class="row" href="#copy"><span class="n">“copy-of” in the web address</span><span class="track"><span class="fill" style="width:24%"></span></span><span class="v">24%</span><span class="tip">222 of 913 shops. Typical affected shop: 3 products.</span></a>
+      <a class="row" href="#low"><span class="n">A “was” price below the selling price</span><span class="track"><span class="fill" style="width:21%"></span></span><span class="v">21%</span><span class="tip">196 of 913 shops. Typical affected shop: 2 products.</span></a>
+    <details>
+      <summary>See the figures as a table</summary>
+      <div class="scroll"><table>
+        <thead><tr><th>Gap</th><th class="r">Shops</th><th class="r">Share</th><th class="r">Typical affected shop</th></tr></thead>
+        <tbody>
+          <tr><td>Products with no description</td><td class="r">319</td><td class="r">35%</td><td class="r">4 products</td></tr>
+          <tr><td>One SKU on two different products</td><td class="r">249</td><td class="r">27%</td><td class="r">8 products</td></tr>
+          <tr><td>Products with no image</td><td class="r">232</td><td class="r">25%</td><td class="r">2 products</td></tr>
+          <tr><td>One option, spelled two ways</td><td class="r">231</td><td class="r">25%</td><td class="r">1 option name</td></tr>
+          <tr><td>“copy-of” in the web address</td><td class="r">222</td><td class="r">24%</td><td class="r">3 products</td></tr>
+          <tr><td>A “was” price below the selling price</td><td class="r">196</td><td class="r">21%</td><td class="r">2 products</td></tr>
+        </tbody>
+      </table></div>
+    </details>
+  </div>
+
+  <h2>What each one means, and the fix</h2>
+  <p class="narrow">“Export” below means the product export in your Shopify admin, which opens as a spreadsheet. A product with several variants takes several rows; only its first row carries the title and description.</p>
+  <section class="item" id="nodesc">
+    <div class="big">35%<small>319 of 913 shops</small></div>
+    <div><h3>Products with no description</h3><p>The product page has no words beyond the name, price and options. Shoppers with a question have nothing to read, and search engines have little more than the product name to go on.</p><p class="fix"><b>To fix it:</b> Filter the export for rows that have a title but a blank description. Start with whatever sells best.</p></div>
+  </section>
+  <section class="item" id="sku">
+    <div class="big">27%<small>249 of 913 shops</small></div>
+    <div><h3>One SKU on two different products</h3><p>The same stock code sits on two or more separate products. Stock, order and accounting tools that match on SKU can mix the two up. Sometimes it is deliberate, for example one item sold through two listings.</p><p class="fix"><b>To fix it:</b> Sort the export by SKU and look for a code that repeats against a different product handle.</p></div>
+  </section>
+  <section class="item" id="noimg">
+    <div class="big">25%<small>232 of 913 shops</small></div>
+    <div><h3>Products with no image</h3><p>The product is published without a single picture. In a collection it sits as an empty placeholder beside products that have photos.</p><p class="fix"><b>To fix it:</b> Filter the export for rows that have a title but no image, then add a photo or unpublish the product until you have one.</p></div>
+  </section>
+  <section class="item" id="opt">
+    <div class="big">25%<small>231 of 913 shops</small></div>
+    <div><h3>One option, spelled two ways</h3><p>“Size” on most products and “size” on a few, or a stray space after the word. Collection filters can list them as two separate choices, so a shopper who picks one misses the products under the other.</p><p class="fix"><b>To fix it:</b> Pick one spelling and rename the option on the few products that differ.</p></div>
+  </section>
+  <section class="item" id="copy">
+    <div class="big">24%<small>222 of 913 shops</small></div>
+    <div><h3>“copy-of” in the web address</h3><p>When you duplicate a product, Shopify can put “copy-of” in the new one’s address, and renaming the product later does not change it. Customers see it in the address bar and in every link they share.</p><p class="fix"><b>To fix it:</b> Filter the export’s handle column for “copy-of”. For each one, edit the address under the product’s search engine listing, and tick “Create a URL redirect” so old links keep working.</p></div>
+  </section>
+  <section class="item" id="low">
+    <div class="big">21%<small>196 of 913 shops</small></div>
+    <div><h3>A “was” price below the selling price</h3><p>The compare-at price is lower than the price being charged. Themes normally show a sale only when the compare-at price is the higher one. So either a sale is not showing, or the price went up and the old figure was left behind.</p><p class="fix"><b>To fix it:</b> Compare the two price columns in the export. Clear the compare-at price, or correct it so it is higher than the selling price.</p></div>
+  </section>
+
+  <div class="ask">
+    <h2>Want us to check your shop?</h2>
+    <p class="narrow">Send your shop’s address. We read what it already publishes and reply with the first fixes written out, free. We never ask for a login, and we can’t see your admin, orders or customers.</p>
+    <a class="cta" href="mailto:jobin@homeberry.ai?subject=Please%20check%20my%20shop&amp;body=My%20shop%20address%20is%3A%20">Ask for a free check</a>
+    <p class="fine">Or write to <a href="mailto:jobin@homeberry.ai?subject=Please%20check%20my%20shop&amp;body=My%20shop%20address%20is%3A%20">jobin@homeberry.ai</a>. If you want the complete list afterwards, it costs £49 to £149 ($59 to $189) depending on size, and you pay only if you decide to use it.</p>
+  </div>
+
+  <h2>How we counted, and what this can’t tell you</h2>
+  <ul>
+    <li><b>These shops are not a random sample.</b> They came from a public lookup of Shopify’s servers that mostly returned names beginning with a number, and 73% of them do. Read the percentages as what we found in these 913 shops, not in all of Shopify.</li>
+    <li><b>Who is in it:</b> shops with 30 to 3,000 products. 693 are in the United States, 83 in the United Kingdom, 72 in Canada, 45 in Australia and 20 in India. We read up to 2,000 products from each.</li>
+    <li><b>The figures lean low.</b> Where the same gap covered more than 40% of a shop’s products, we left that shop out of that figure, because it is probably how the shop works. That took 47 shops out of the “no description” figure alone.</li>
+    <li><b>Some of these will be deliberate.</b> A feed shows what is there, not why.</li>
+    <li><b>What we left out:</b> our software also flags likely spelling slips in product names. When we read a batch of those by hand, about half were real names or deliberate spellings, so we are not publishing a figure.</li>
+    <li>The counting is done by software, and this page was written with AI assistance.</li>
+  </ul>
+
+  <footer>
+    Listed by Homeberry is a service of Homeberry AI Solutions Ltd, registered in England and Wales, company no. 16797161. Registered office: 35 Penistone Road North, Sheffield S6 1LP, United Kingdom. Contact: <a href="mailto:jobin@homeberry.ai">jobin@homeberry.ai</a>. Not affiliated with Shopify. This page uses no cookies and no tracking.
+  </footer>
+</div>
+</body>
+</html>
