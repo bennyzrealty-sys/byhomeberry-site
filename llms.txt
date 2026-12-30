@@ -1,6 +1,6 @@
 # Homeberry
 
-> Kept with Jobin's portfolio. byhomeberry.com is the site of Homeberry AI Solutions Ltd (registered in England and Wales, company number 16797161) and of its founder, Jobin Benny, who builds and runs systems, bots and films for businesses.
+> byhomeberry.com is the site of Homeberry AI Solutions Ltd (registered in England and Wales, company number 16797161) and of its founder, Jobin Benny, who builds and runs systems, bots and films for businesses.
 
 ## Jobin Benny
 
@@ -11,6 +11,9 @@
 
 - [For estate agencies](https://byhomeberry.com/agencies/): getting an agency named by ChatGPT and found on Google, one agency per town, paid only if the agreed target is met.
 - [Home page](https://byhomeberry.com/): Homeberry's current services.
+- [Listed by Homeberry](https://byhomeberry.com/): checks a Shopify shop's public product catalogue for slips such as missing descriptions, sale prices that don't show and "copy-of" web addresses. The first fixes are free; the full fix file costs £49 to £149 ($59 to $189), paid only if used. To ask for a check, email the shop's address to jobin@homeberry.ai.
+- [What we found in 913 Shopify catalogues](https://byhomeberry.com/shopify-findings/): how common six catalogue gaps are, how to fix each one yourself, how the figures were counted and what they can't show.
+- [Indexed by Homeberry](https://byhomeberry.com/): writes the unused App Store keyword fields for iOS apps with an English-only listing. The first field is free; the keyword pack costs £39 ($49), paid only if used. Contact: jobin@homeberry.ai.
 - [Homeberry Bid Desk](https://byhomeberry.com/bid-desk/): tender answers for UK home-care providers, repaired or written.
 
 ## Contact
